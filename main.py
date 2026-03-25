@@ -35,7 +35,7 @@ def extract_proof_from_header(headers, html):
         generator_meta = soup.find('meta', attrs={'name': 'generator'})
         if generator_meta and generator_meta.get('content'):
             proofs.append(f"Meta generator: {generator_meta.get('content')}")
-    return proofs if proofs else "Could find out only using headers"
+    return " | ".join(proofs) if proofs else "Could find out only using headers"
 
 def scan_domain(domain): 
     domain = str(domain).strip()
@@ -63,7 +63,7 @@ def scan_domain(domain):
             result['technologies_found'] = ", ".join(technologies)
             result['technology_count'] = len(technologies)
         else :
-            result['technologies_found'] = 0
+            result['technologies_found'] = ""
         result['proof_extracted'] = extract_proof_from_header(response.headers, response.text)
     except RequestException as e:
         # try http is https fails:
@@ -87,7 +87,7 @@ def scan_domain(domain):
 
 def main():
     if not os.path.exists(INPUT_FILE):
-        print("Error: cannot find '{INPUT_FILE}'")
+        print(f"Error: cannot find '{INPUT_FILE}'")
         return
     data = pd.read_parquet(INPUT_FILE)
     domain_col = data.columns[0]
@@ -102,14 +102,14 @@ def main():
 
         # process results
         for i, future in enumerate(concurrent.futures.as_completed(future_to_domain), 1):
-            data = future.result()
-            results.append(data)
+            scan_result = future.result()
+            results.append(scan_result)
             
             # print data to console
-            if data['status'] == 'Success':
-                print(f"[{i}/{len(domains_to_scan)}] correct {data['domain']} -> {data['technology_count']} tech found")
+            if scan_result['status'] == 'Success':
+                print(f"[{i}/{len(domains_to_scan)}] correct {scan_result['domain']} -> {scan_result['technology_count']} tech found")
             else:
-                print(f"[{i}/{len(domains_to_scan)}] wrong {data['domain']} -> {data['status'][:50]}")
+                print(f"[{i}/{len(domains_to_scan)}] wrong {scan_result['domain']} -> {scan_result['status'][:50]}")
 
     with open(OUTPUT_FILE, 'w', newline='', encoding='utf-8') as csvfile:
         fieldnames = ['domain', 'scanned_url', 'status', 'technology_count', 'technologies_found', 'proof_extracted']
