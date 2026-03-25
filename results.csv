@@ -1,0 +1,201 @@
+domain,scanned_url,status,technology_count,technologies_found,proof_extracted
+xn--kleoghvidevareservice-qfc.dk,https://xn--kleoghvidevareservice-qfc.dk,Succes,7,"MySQL, Nginx, WordPress, jQuery, PHP, Yoast SEO, Elementor",['server: nginx/1.29.1']
+chavchavadze-m2-41-tbilisi.booked.net,https://chavchavadze-m2-41-tbilisi.booked.net,Succes,1,Cloudflare,['server: cloudflare']
+trs-energycontrol.de,https://trs-energycontrol.de,Succes,4,"React, Lodash, Google Cloud, Wix","['server: Pepyaka', 'Via: 1.1 google', 'Meta generator: Wix.com Website Builder']"
+yourfamilylines.com,https://yourfamilylines.com,Succes,2,"jQuery, Apache",['server: Apache']
+szentkristofudvarhaz.hu,https://szentkristofudvarhaz.hu,Succes,6,"MySQL, PHP, WordPress, jQuery, Google Font API, Apache",['server: Apache']
+231selfstorage.com,https://231selfstorage.com,Succes,6,"MySQL, Cloudflare, WP Engine, WordPress, PHP, Yoast SEO","['server: cloudflare', 'X-Powered-By: WP Engine']"
+jcmobilecigars.com,https://jcmobilecigars.com,Succes,0,,['server: Squarespace']
+coenzwezerijnen.nu,https://coenzwezerijnen.nu,Succes,1,Apache,['server: Apache/2']
+somalidisablesupport.com,https://somalidisablesupport.com,Succes,9,"MySQL, WordPress, jQuery, PHP, jQuery Migrate, Google Font API, Apache, Yoast SEO, Elementor","['server: Apache', 'Meta generator: WordPress 6.9.4']"
+globalrn.com,https://globalrn.com,Succes,1,Cloudflare,['server: cloudflare']
+5starremoval.weebly.com,https://5starremoval.weebly.com,Succes,5,"MySQL, PHP, Cloudflare, jQuery, Weebly",['server: cloudflare']
+gutendorf.ru,https://gutendorf.ru,Succes,9,"MySQL, Nginx, WooCommerce, WordPress, jQuery, PHP, reCAPTCHA, UIKit, Google Font API","['server: nginx/1.28.2', 'Meta generator: WordPress 6.2.2']"
+gapconstructionwi.com,https://gapconstructionwi.com,Succes,4,"React, Lodash, Google Cloud, Wix","['server: Pepyaka', 'Via: 1.1 google', 'Meta generator: Wix.com Website Builder']"
+3xd.co.uk,https://3xd.co.uk,Succes,15,"MySQL, ZURB Foundation, WordPress, jQuery, jsDelivr, PHP, Font Awesome, jQuery Migrate, OneTrust, Cloudflare, WP Engine, reCAPTCHA, Gravity Forms, Bootstrap, Yoast SEO","['server: cloudflare', 'X-Powered-By: WP Engine']"
+newbeaverborough.org,https://newbeaverborough.org,Succes,10,"MySQL, W3 Total Cache, Nginx, OWL Carousel, WordPress, jQuery, PHP, Font Awesome, jQuery Migrate, Elementor","['server: nginx', 'Meta generator: Elementor 3.35.3; features: additional_custom_breakpoints; settings: css_print_method-external, google_font-enabled, font_display-auto']"
+38inspect.com,https://38inspect.com,Succes,10,"MySQL, Kinsta, WordPress, jQuery, PHP, Font Awesome, jQuery Migrate, Cloudflare, Underscore.js, Yoast SEO","['server: cloudflare', 'Meta generator: WordPress 6.9.4']"
+katesworldtravel.com,https://katesworldtravel.com,Succes,11,"MySQL, Nginx, WordPress, jQuery, PHP, Font Awesome, jQuery Migrate, Swiper Slider, Google Font API, Yoast SEO, Elementor","['server: nginx/1.27.2', 'Meta generator: WordPress 6.9.4']"
+gogroupauto.com,https://gogroupauto.com,Succes,7,"Akamai, React, Nginx, jQuery UI, Google Tag Manager, jQuery, Bootstrap",['server: nginx']
+largsbaychiropractic.com.au,https://largsbaychiropractic.com.au,Succes,4,"Google Font API, Stimulus, Cart Functionality, Squarespace",['server: Squarespace']
+rsthealthcare.com,https://rsthealthcare.com,Succes,3,"LiteSpeed, PHP, Google Font API","['server: LiteSpeed', 'X-Powered-By: PHP/7.4.33']"
+imgs.co.jp,https://imgs.co.jp,Succes,6,"Akamai, Adobe Experience Manager, Google Tag Manager, jQuery, Java, Apache",['server: Apache']
+dioxoxigenio.com.br,https://dioxoxigenio.com.br,Succes,2,"Google Font API, Apache",['server: Apache']
+disneystore.com,https://disneystore.com,Succes,6,"Akamai, Salesforce Commerce Cloud, OneTrust, Cloudflare, reCAPTCHA, Cart Functionality",['server: cloudflare']
+clotting-guide.online,https://clotting-guide.online,Succes,9,"MySQL, WordPress, jQuery, PHP, Font Awesome, jQuery Migrate, Underscore.js, Google Font API, Apache","['server: Apache', 'Meta generator: WordPress 6.9.4']"
+ferienwohnung-kastell.de,https://ferienwohnung-kastell.de,"Failed: HTTPConnectionPool(host='ferienwohnung-kastell.de', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPConnection(host='ferienwohnung-kastell.de', port=80): Failed to resolve 'ferienwohnung-kastell.de' ([Errno -5] No address associated with hostname)""))",0,,
+fsbwyoming.com,https://fsbwyoming.com,Succes,0,,Could find out only using headers
+msc-manching.de,https://msc-manching.de,Succes,9,"MySQL, WordPress, jQuery, PHP, Font Awesome, jQuery Migrate, Google Font API, Apache, Bootstrap","['server: Apache', 'Meta generator: WordPress 6.2.9']"
+sgsextremaratio.it,https://sgsextremaratio.it,Succes,5,"Nginx, Node.js, Nuxt.js, Vue.js, Ubuntu","['server: nginx/1.18.0 (Ubuntu)', 'X-Powered-By: Nuxt']"
+doringpoort.com,https://doringpoort.com,Succes,10,"MySQL, Nginx, WordPress, jQuery, PHP, Font Awesome, jQuery Migrate, Google Font API, Yoast SEO, Elementor","['server: nginx', 'Meta generator: WordPress 6.9.4']"
+coastwidemechanicalcentralcoast.com.au,https://coastwidemechanicalcentralcoast.com.au,Succes,6,"MySQL, WordPress, PHP, Litespeed Cache, LiteSpeed, Google Font API","['server: LiteSpeed', 'X-Powered-By: PHP/7.4.33', 'Meta generator: Divi v.4.27.6']"
+doortodoororganics.com,https://doortodoororganics.com,Succes,3,"Cloudflare, AMP, Font Awesome",['server: cloudflare']
+jobresourcecentre.com,https://jobresourcecentre.com,Succes,18,"Slick, WordPress, jQuery, Font Awesome, reCAPTCHA, Google Font API, Bootstrap, MySQL, MailChimp, PHP, Select2, Elementor, jQuery Migrate, Flywheel, Leaflet, animate.css, Revslider, Google Maps","['server: Flywheel/5.1.0', 'Meta generator: WordPress 6.9.4']"
+amourfinder.com,https://amourfinder.com,Succes,1,Akamai,Could find out only using headers
+velvety.eu,https://velvety.eu,Succes,3,"jQuery, jsDelivr, Apache",['server: CERN httpd']
+fisherinvestments.com,https://fisherinvestments.com,Succes,0,,['server: AkamaiGHost']
+kentpropertyrenovations.co.uk,https://kentpropertyrenovations.co.uk,Succes,10,"MySQL, WordPress, Lightbox, jQuery, PHP, Yoast SEO, Font Awesome, Modernizr, Apache, Bootstrap","['server: Apache', 'Meta generator: WordPress 6.0']"
+familybroker.cz,https://familybroker.cz,Succes,1,Nginx,['server: nginx']
+253media.com,https://253media.com,Succes,6,"Google Tag Manager, jQuery, jsDelivr, Webflow, Cloudflare, Google Font API",['server: cloudflare']
+rionecontrastanga.net,https://rionecontrastanga.net,Succes,8,"MySQL, WordPress, PHP, jQuery, Font Awesome, jQuery Migrate, Revslider, Google Font API","['X-Powered-By: PHP/7.4.33', 'Meta generator: Powered by LayerSlider 6.7.5 - Multi-Purpose, Responsive, Parallax, Mobile-Friendly Slider Plugin for WordPress.']"
+5w.design,https://5w.design,Succes,9,"MySQL, WordPress, jQuery, TrackJs, PHP, jQuery Migrate, Cloudflare, WP Engine, Yoast SEO","['server: cloudflare', 'X-Powered-By: WP Engine']"
+genesisny.net,https://genesisny.net,Succes,2,"LiteSpeed, Google Analytics",['server: LiteSpeed']
+centreconsiliereavort.ro,https://centreconsiliereavort.ro,Succes,7,"MySQL, WordPress, PHP, jQuery, YouTube, LiteSpeed, jQuery Migrate","['server: LiteSpeed', 'X-Powered-By: PHP/7.4.33', 'Meta generator: WordPress 6.9.4']"
+marien-apotheke-grefrath-app.de,https://marien-apotheke-grefrath-app.de,Succes,0,0,Could find out only using headers
+abcdpinturas.com.br,https://abcdpinturas.com.br,"Failed: HTTPConnectionPool(host='abcdpinturas.com.br', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPConnection(host='abcdpinturas.com.br', port=80): Failed to resolve 'abcdpinturas.com.br' ([Errno -2] Name or service not known)""))",0,,
+11853prospecthill.com,https://11853prospecthill.com,Succes,8,"Slick, Google Tag Manager, jQuery, jsDelivr, Handlebars, Cloudflare, Google Font API, UserWay","['server: cloudflare', 'X-Powered-By: Luxury Presence']"
+infoaboutnetwork.com,https://infoaboutnetwork.com,Succes,2,"Cloudflare, reCAPTCHA",['server: cloudflare']
+stwannas.com,https://stwannas.com,Succes,1,Cloudflare,['server: cloudflare']
+avocatalinamanciu.ro,https://avocatalinamanciu.ro,Succes,13,"MySQL, WordPress, Lightbox, jQuery, PHP, Font Awesome, LiteSpeed, Litespeed Cache, jQuery Migrate, Google Font API, Flickity, Yoast SEO, Elementor","['server: LiteSpeed', 'Meta generator: WordPress 6.9.4']"
+huberautomotive.com,https://huberautomotive.com,Succes,7,"Akamai, React, Nginx, jQuery UI, Google Tag Manager, jQuery, Bootstrap",['server: nginx']
+4stonebuildings.com,https://4stonebuildings.com,Succes,9,"MySQL, Kinsta, WordPress, jQuery, PHP, Font Awesome, jQuery Migrate, Cloudflare, Yoast SEO",['server: cloudflare']
+lojatatical.com.br,https://lojatatical.com.br,Succes,13,"MySQL, Magento, GoCache, OWL Carousel, PHP, Google Sign-in, jQuery, Font Awesome, RequireJS, animate.css, Google Font API, Bootstrap, Cart Functionality",['server: gocache']
+sprucemeadowsmd.com,https://sprucemeadowsmd.com,Succes,7,"MySQL, WordPress, PHP, jQuery, jQuery Migrate, Google Font API, Apache","['server: Apache', 'X-Powered-By: PHP/8.3.30']"
+empresasori.com,https://empresasori.com,Succes,14,"MySQL, Lodash, OWL Carousel, WooCommerce, WordPress, PHP, jQuery, Font Awesome, jQuery Migrate, animate.css, Revslider, Google Font API, Apache, Bootstrap","['server: Apache', 'X-Powered-By: PHP/8.0.30', 'Meta generator: WordPress 6.3.8']"
+dssfla.com,https://dssfla.com,Succes,7,"MySQL, Nginx, WordPress, jQuery, PHP, reCAPTCHA, Google Font API","['server: nginx/1.25.5', 'Meta generator: WordPress 6.9.4']"
+passwordstore.it,https://passwordstore.it,Succes,5,"MySQL, WordPress, PHP, Apache, Elementor","['server: Apache', 'Meta generator: WordPress 6.9.4']"
+arenaskolor.se,https://arenaskolor.se,Succes,10,"MySQL, Nginx, WordPress, Seravo, jQuery, PHP, jQuery Migrate, Google Font API, Yoast SEO, Elementor","['server: nginx', 'X-Powered-By: Seravo', 'Meta generator: WordPress 6.8.5']"
+maniaupiekszania.pl,https://maniaupiekszania.pl,Succes,13,"MySQL, WordPress, Lightbox, jQuery, PHP, Font Awesome, Apache, animate.css, Underscore.js, Google Font API, Flickity, Yoast SEO, Elementor","['server: Apache/2', 'Meta generator: WordPress 6.9.4']"
+loizillon.com,https://loizillon.com,Succes,5,"OWL Carousel, jQuery, jsDelivr, Font Awesome, Bootstrap",Could find out only using headers
+boken.ch,https://boken.ch,Succes,9,"MySQL, WordPress, jQuery, PHP, Font Awesome, jQuery Migrate, Google Font API, Apache, Yoast SEO","['server: Apache', 'Meta generator: WordPress 6.2.9']"
+lets.gr,https://lets.gr,Succes,1,Nginx,['server: nginx']
+natedea.co.uk,https://natedea.co.uk,Succes,9,"MySQL, Nginx, WordPress, Google Tag Manager, jQuery, PHP, WP Engine, reCAPTCHA, Yoast SEO","['server: nginx', 'X-Powered-By: WP Engine']"
+haus-muehlenfeld-pommerby.de,https://haus-muehlenfeld-pommerby.de,Succes,3,"Nginx, jQuery, Duda",['server: nginx']
+weducars.co.za,https://weducars.co.za,Succes,14,"Slick, MySQL, WooCommerce, WordPress, jQuery, Google Sign-in, PHP, Font Awesome, LiteSpeed, jQuery Migrate, Revslider, Google Font API, Yoast SEO, Elementor","['server: LiteSpeed', 'Meta generator: WordPress 6.9.4']"
+2020wealthadvisory.com,https://2020wealthadvisory.com,Succes,9,"MySQL, WordPress, jQuery, PHP, Font Awesome, jQuery Migrate, Cloudflare, Swiper Slider, Elementor","['server: cloudflare', 'X-Powered-By: Elementor Cloud', 'Meta generator: WordPress 6.9.4']"
+restwellstreetmedicalcentre.com.au,https://restwellstreetmedicalcentre.com.au,Succes,5,"jQuery, Font Awesome, LiteSpeed, Google Font API, Bootstrap",['server: LiteSpeed']
+aaice.net,https://aaice.net,Succes,9,"MySQL, WordPress, jQuery, PHP, jQuery Migrate, Cloudflare, Swiper Slider, Google Font API, Yoast SEO","['server: cloudflare', 'Meta generator: Divi v.4.27.6']"
+den-a-sha.co.jp,https://den-a-sha.co.jp,Succes,1,Apache,['server: Apache']
+itsolutions24.pl,https://itsolutions24.pl,Succes,6,"jQuery Migrate, MySQL, PHP, WordPress, jQuery, Apache","['server: Apache', 'Meta generator: WordPress 6.9.4']"
+aida-cruises.at,https://aida-cruises.at,Succes,5,"Akamai, Adobe Experience Manager, Java, reCAPTCHA, Cart Functionality",Could find out only using headers
+mehmetefendimacedonia.com,https://mehmetefendimacedonia.com,Succes,4,"Cufon, SWFObject, jQuery, Apache",['server: Apache']
+2ldm.com,https://2ldm.com,Succes,13,"MySQL, Vue.js, WordPress, jQuery, PHP, Sucuri, Font Awesome, jQuery Migrate, Cloudflare, animate.css, Swiper Slider, Google Font API, Yoast SEO","['server: Sucuri/Cloudproxy', 'Meta generator: Site Kit by Google 1.174.0']"
+laplumedelisibilite.fr,https://laplumedelisibilite.fr,Succes,5,"Nginx, PHP, jQuery, Font Awesome, Google Font API","['server: nginx', 'X-Powered-By: PHP/8.2.30, PleskLin']"
+skywayrestaurants.net,https://skywayrestaurants.net,Succes,10,"MySQL, Nginx, WordPress, jQuery, PHP, Font Awesome, jQuery Migrate, Google Font API, Yoast SEO, Elementor","['server: nginx/1.27.2', 'Meta generator: WordPress 6.9.4']"
+365outsource.com,https://365outsource.com,Succes,12,"MySQL, WordPress, Google Tag Manager, PHP, jQuery, Font Awesome, Litespeed Cache, jQuery Migrate, Cloudflare, Google Font API, Yoast SEO, Elementor","['server: cloudflare', 'X-Powered-By: PHP/8.2.29', 'Meta generator: WordPress 6.9.4']"
+1planettechnologies.weebly.com,https://1planettechnologies.weebly.com,Succes,5,"MySQL, PHP, Cloudflare, jQuery, Weebly",['server: cloudflare']
+hnafirm.com,https://hnafirm.com,Succes,8,"Nginx, OWL Carousel, Ubuntu, jQuery, jsDelivr, Font Awesome, Google Font API, Bootstrap",['server: nginx/1.18.0 (Ubuntu)']
+seringa-safaris.com,https://seringa-safaris.com,Succes,10,"jQuery, PHP, Font Awesome, YouTube, jQuery Migrate, Joomla, animate.css, Google Font API, Apache, Bootstrap","['server: Apache', 'Meta generator: Joomla! - Open Source Content Management']"
+soziale-dreigliederung.de,https://soziale-dreigliederung.de,Succes,3,"OpenResty, Nginx, Lua",['server: openresty/1.25.3.2']
+produkttheater.de,https://produkttheater.de,Succes,6,"Nginx, Vue.js, jQuery, reCAPTCHA, Bootstrap, Google Maps",['server: nginx']
+premierhomeremodeling.net,https://premierhomeremodeling.net,Succes,1,Nginx,['server: nginx']
+unnames.com,https://unnames.com,Succes,6,"Slick, jQuery, jsDelivr, Cloudflare, Apple Pay, Cart Functionality",['server: cloudflare']
+antikebau.de,https://antikebau.de,Succes,1,Apache,['server: Apache']
+westchesterpointechiro.com,https://westchesterpointechiro.com,Succes,3,"jQuery Migrate, jQuery, Apache",['server: Apache']
+ecolab.com,https://ecolab.com,Succes,9,"Akamai, Google Tag Manager, jQuery, AppDynamics, Modernizr, OneTrust, RequireJS, reCAPTCHA, Google Font API",Could find out only using headers
+3strandschurch.org,https://3strandschurch.org,Succes,9,"MySQL, OWL Carousel, WordPress, jQuery, PHP, jQuery Migrate, Cloudflare, WP Engine, Google Font API","['server: cloudflare', 'X-Powered-By: WP Engine']"
+resourceservicesolutions.com,https://resourceservicesolutions.com,Succes,4,"Apache, jQuery, jsDelivr, FancyBox",['server: Apache']
+nielsbirk.dk,https://nielsbirk.dk,Succes,5,"Nginx, Cookiebot, Google Tag Manager, UIKit, Google Font API",['server: nginx']
+skywardspeech.com.au,https://skywardspeech.com.au,Succes,1,Apache,['server: Apache']
+sevecoitalia.com,https://sevecoitalia.com,Succes,8,"Google Font API, jQuery UI, Google Tag Manager, Windows Server, jQuery, Font Awesome, IIS, Microsoft ASP.NET","['server: Microsoft-IIS/8.0', 'X-Powered-By: ASP.NET']"
+cei-expertises.fr,https://cei-expertises.fr,Succes,9,"Slick, MySQL, WordPress, PHP, jQuery, LiteSpeed, jQuery Migrate, Modernizr, Yoast SEO","['server: LiteSpeed', 'X-Powered-By: PHP/8.2.29', 'Meta generator: THEMEENFANT v.1.0']"
+europeaninns.com,https://europeaninns.com,Succes,1,Apache,['server: Apache/2']
+handycars.com,https://handycars.com,Succes,8,"Akamai, React, Nginx, Slick, jQuery UI, Google Tag Manager, jQuery, Bootstrap",['server: nginx']
+roccofortehotels.cn,https://roccofortehotels.cn,Succes,7,"Akamai, Slick, jQuery, jsDelivr, Moment.js, reCAPTCHA, UserWay",Could find out only using headers
+branson-connection.com,https://branson-connection.com,Succes,3,"OpenResty, Nginx, Lua",['server: openresty']
+cultivateventures.co.nz,https://cultivateventures.co.nz,Succes,4,"Google Font API, Stimulus, Cart Functionality, Squarespace",['server: Squarespace']
+radxmobile.com,https://radxmobile.com,Succes,4,"React, Lodash, Google Cloud, Wix","['server: Pepyaka', 'Via: 1.1 google', 'Meta generator: Wix.com Website Builder']"
+amaronbattery.in,https://amaronbattery.in,Succes,3,"LiteSpeed, PHP, jQuery","['server: LiteSpeed', 'X-Powered-By: PHP/7.2.34']"
+massageforworldpeace.com,https://massageforworldpeace.com,Succes,2,"Apache, MyWebsite","['server: Apache', 'Meta generator: IONOS MyWebsite']"
+3bsexcavating.com,https://3bsexcavating.com,Succes,11,"MySQL, jQuery Mobile, WordPress, Google Tag Manager, jQuery, PHP, Font Awesome, jQuery Migrate, Cloudflare, WP Engine, Yoast SEO","['server: cloudflare', 'X-Powered-By: WP Engine', 'Meta generator: Divi Child v.1.0.0']"
+2-com.net,https://2-com.net,Succes,5,"Cloudflare, IIS, reCAPTCHA, Windows Server, Microsoft ASP.NET","['server: cloudflare', 'X-Powered-By: ASP.NET']"
+phucankhanggroup.com,https://phucankhanggroup.com,Succes,13,"Slick, Facebook, OWL Carousel, jQuery UI, Windows Server, jQuery, Font Awesome, Modernizr, IIS, animate.css, Microsoft ASP.NET, FancyBox, Bootstrap",['server: Microsoft-IIS/10.0']
+weissbauchpapageien.de,https://weissbauchpapageien.de,Succes,1,Cloudflare,['server: cloudflare']
+hansis-knusperhendl-foodtruck.eatbu.com,https://hansis-knusperhendl-foodtruck.eatbu.com,Succes,2,"Google Tag Manager, Google Cloud",['Via: 1.1 google']
+959marine.com,https://959marine.com,Succes,5,"MySQL, PHP, Cloudflare, jQuery, Weebly",['server: cloudflare']
+bas-ingenieria.cl,https://bas-ingenieria.cl,Succes,6,"Lightbox, jQuery, Font Awesome, Google Font API, Apache, Bootstrap",['server: Apache']
+broganlmt.com,https://broganlmt.com,Succes,4,"React, Lodash, Google Cloud, Wix","['server: Pepyaka', 'Via: 1.1 google', 'Meta generator: Wix.com Website Builder']"
+buchhaltungsservice-koenig.de,https://buchhaltungsservice-koenig.de,Succes,8,"MySQL, WordPress, PHP, jQuery, UNIX, jQuery Migrate, animate.css, Apache","['server: Apache/2.4.66 (Unix)', 'X-Powered-By: PHP/8.4.19', 'Meta generator: WordPress 6.9.4']"
+juanmunozhomesmart.com,https://juanmunozhomesmart.com,Succes,5,"Akamai, jQuery, jsDelivr, Google Font API, Bootstrap",Could find out only using headers
+261welfarefund.com,https://261welfarefund.com,Succes,8,"MySQL, prettyPhoto, WordPress, jQuery, PHP, Cloudflare, WP Engine, Google Font API","['server: cloudflare', 'X-Powered-By: WP Engine']"
+costa-coffee.be,https://costa-coffee.be,Succes,7,"Akamai, Gatsby, React, Google Tag Manager, Contentful, OneTrust, webpack","['server: AkamaiNetStorage', 'Meta generator: CW 3.87.0']"
+solvos.nl,https://solvos.nl,Succes,10,"Redis Object Cache, MySQL, WordPress, jQuery, PHP, Font Awesome, jQuery Migrate, Redis, Yoast SEO, Elementor","['server: Prometheus', 'Meta generator: WordPress 6.9.1']"
+3dwealthadvisory.com,https://3dwealthadvisory.com,Succes,9,"MySQL, WordPress, jQuery, PHP, Font Awesome, jQuery Migrate, three.js, Cloudflare, Swiper Slider","['server: cloudflare', 'Meta generator: Divi v.4.27.6']"
+lscms.org,https://lscms.org,Succes,10,"MySQL, WordPress, jQuery, PHP, Font Awesome, jQuery Migrate, Swiper Slider, Apache, Bootstrap, Elementor","['server: Apache', 'Meta generator: WordPress 6.9.4']"
+disinfestazioniepiscine.it,https://disinfestazioniepiscine.it,Succes,17,"Ionicons, Nginx, OWL Carousel, WordPress, Google Tag Manager, jQuery, Font Awesome, reCAPTCHA, Google Font API, MySQL, jQuery UI, Lightbox, PHP, jQuery Migrate, animate.css, Revslider, Yoast SEO","['server: nginx', 'Meta generator: WordPress 4.5.32']"
+nevsproductions.com,https://nevsproductions.com,Succes,7,"Odoo, Nginx, Less, Node.js, PostgreSQL, Python, Font Awesome","['server: nginx', 'Meta generator: Odoo']"
+orifoodsco.com,https://orifoodsco.com,Succes,4,"Google Font API, Stimulus, Cart Functionality, Squarespace",['server: Squarespace']
+insieme.stanford.edu,https://insieme.stanford.edu,Succes,9,"Amazon EC2, jQuery, PHP, Amazon Web Services, Drupal, Font Awesome, Cloud Platform, Percona, Apache",Could find out only using headers
+makpharma-eg.com,https://makpharma-eg.com,Succes,1,GoDaddy Website Builder,"['server: DPS/2.0.0+sha-a68dda9', 'Meta generator: Starfield Technologies; Go Daddy Website Builder 8.0.0000']"
+ejc-courtage-assurances.fr,https://ejc-courtage-assurances.fr,Succes,2,"PHP, jQuery","['server: OVHcloud', 'X-Powered-By: PHP/8.1']"
+layer7innovations.ca,https://layer7innovations.ca,Succes,4,"Cloudflare, jQuery, Bootstrap, YouTube",['server: cloudflare']
+deerfieldbeachautomall.com,https://deerfieldbeachautomall.com,Succes,7,"Akamai, React, Nginx, jQuery UI, Google Tag Manager, jQuery, Bootstrap",['server: nginx']
+mysterion.hr,https://mysterion.hr,Succes,14,"Slick, MySQL, WordPress, jQuery, PHP, Select2, Font Awesome, jQuery Migrate, Cloudflare, reCAPTCHA, Revslider, Google Font API, Bootstrap, Yoast SEO","['server: cloudflare', 'Meta generator: WordPress 5.0.22']"
+ferrateoxidant.com,https://ferrateoxidant.com,Succes,10,"MySQL, WordPress, jQuery, PHP, Font Awesome, jQuery Migrate, Apache, Google Font API, Google PageSpeed, Elementor","['server: Apache', 'Meta generator: WordPress 6.4.8']"
+lorenz-baumarkt.de,https://lorenz-baumarkt.de,Succes,8,"MySQL, Symfony, PHP, jQuery, Stimulus, Shopware, Apache, Cart Functionality",['server: Apache']
+kande-hoikuen.ed.jp,https://kande-hoikuen.ed.jp,Succes,2,"Nginx, jQuery",['server: nginx']
+oakwell.vet,https://oakwell.vet,Succes,11,"MySQL, Nginx, WordPress, Google Tag Manager, jQuery, PHP, Font Awesome, YouTube, jQuery Migrate, Google Font API, Yoast SEO","['server: nginx-rc', 'Meta generator: WordPress 6.9.4']"
+eclairage-solaire-occitanie.com,https://eclairage-solaire-occitanie.com,Succes,4,"React, Lodash, Google Cloud, Wix","['server: Pepyaka', 'Via: 1.1 google', 'Meta generator: Wix.com Website Builder']"
+cmc01village.com,https://cmc01village.com,Succes,6,"Google Tag Manager, jQuery, Webflow, Cloudflare, reCAPTCHA, Google Font API","['server: cloudflare', 'Meta generator: Webflow']"
+howellmotors.com,https://howellmotors.com,Succes,7,"Akamai, React, Nginx, jQuery UI, Google Tag Manager, jQuery, Bootstrap",['server: nginx']
+cmresolutions.com,https://cmresolutions.com,Succes,2,"Microsoft Word, Apache",['server: Apache']
+wglchurch.com,https://wglchurch.com,Succes,0,0,Could find out only using headers
+maiquotes.net,https://maiquotes.net,Succes,10,"MySQL, WordPress, jQuery UI, PHP, jQuery, Yoast SEO, Apache, Modernizr, FancyBox, Bootstrap","['server: Apache/2.4.37', 'X-Powered-By: PHP/8.2.30', 'Meta generator: WPML ver:4.8.5 stt:1,2;']"
+nwmotorinn.com,https://nwmotorinn.com,Succes,9,"React, Netlify, jQuery, AMP, RequireJS, Cloudflare, Polyfill, Google Font API, Cart Functionality",['server: cloudflare']
+alabamabuildingcontractor.com,https://alabamabuildingcontractor.com,Succes,6,"MySQL, WordPress, PHP, jQuery, jQuery Migrate, Cloudflare","['server: cloudflare', 'X-Powered-By: PHP/8.3.30, PleskLin', 'Meta generator: Divi v.4.22.2']"
+dorpsbelangen.nu,https://dorpsbelangen.nu,Succes,12,"MySQL, OWL Carousel, WordPress, PHP, jQuery, Font Awesome, jQuery Migrate, Moment.js, reCAPTCHA, Google Font API, Apache, Varnish","['server: Apache', 'X-Powered-By: PHP/8.4.19', 'Via: 1.1 webcache1 (Varnish/trunk)', 'Meta generator: WordPress 6.9.4']"
+sdmdjentertainment.com,https://sdmdjentertainment.com,Succes,1,GoDaddy Website Builder,"['server: DPS/2.0.0+sha-a68dda9', 'Meta generator: Starfield Technologies; Go Daddy Website Builder 8.0.0000']"
+littlerockafamily.de,https://littlerockafamily.de,"Failed: HTTPConnectionPool(host='littlerockafamily.de', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPConnection(host='littlerockafamily.de', port=80): Failed to resolve 'littlerockafamily.de' ([Errno -3] Temporary failure in name resolution)""))",0,,
+evelynanders.com,https://evelynanders.com,Succes,6,"PHP, jQuery, UNIX, reCAPTCHA, Apache, Varnish","['server: Apache/2.4.66 (Unix)', 'X-Powered-By: PHP/7.4.33', 'Via: 1.1 ip-172-31-105-253 (Varnish/7.5)']"
+jenniferbacksteininteriors.com,https://jenniferbacksteininteriors.com,Succes,4,"Google Font API, Stimulus, Cart Functionality, Squarespace",['server: Squarespace']
+domekvefaru.com,https://domekvefaru.com,Succes,0,0,"['server: webnode', 'Meta generator: Webnode 2']"
+powercleaning.services,https://powercleaning.services,Succes,8,"MySQL, Nginx, WordPress, Google Tag Manager, jQuery, PHP, Google Font API, Yoast SEO",['server: nginx']
+ideenhunger.com,https://ideenhunger.com,Succes,5,"Google Tag Manager, jQuery, YouTube, Webflow, Cloudflare",['server: cloudflare']
+stoperbis.pl,https://stoperbis.pl,Succes,2,"jQuery, Apache",['server: Apache/2']
+northshoremacnut.com,https://northshoremacnut.com,Succes,4,"React, Lodash, Google Cloud, Wix","['server: Pepyaka', 'Via: 1.1 google', 'Meta generator: Wix.com Website Builder']"
+allegrocreditbeta.com,https://allegrocreditbeta.com,Succes,7,"Akamai, jQuery, Amazon Web Services, Font Awesome, Amazon Cloudfront, Google Font API, Bootstrap",['server: CloudFront']
+elcolegiocongresosyrestaurante.com,https://elcolegiocongresosyrestaurante.com,Succes,2,"Nginx, Font Awesome",['server: nginx']
+verticalcommunitychurch.com,https://verticalcommunitychurch.com,Succes,1,Apache,['server: Apache']
+a3sec.com,https://a3sec.com,Succes,6,"Google Tag Manager, jQuery, jsDelivr, HubSpot, jQuery Migrate, Cloudflare","['server: cloudflare', 'Meta generator: HubSpot']"
+concrete-fitness.edan.io,https://concrete-fitness.edan.io,Succes,5,"Google AdSense, jQuery, Cloudflare, Swiper Slider, Bootstrap",['server: cloudflare']
+jonesbuickgmc.com,https://jonesbuickgmc.com,"Failed: HTTPConnectionPool(host='jonesbuickgmc.com', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPConnection(host='jonesbuickgmc.com', port=80): Failed to resolve 'jonesbuickgmc.com' ([Errno -2] Name or service not known)""))",0,,
+la-residenza-del-principe-rome-it.booked.net,https://la-residenza-del-principe-rome-it.booked.net,Succes,1,Cloudflare,['server: cloudflare']
+gitesducharmois.fr,https://gitesducharmois.fr,Succes,4,"React, Lodash, Google Cloud, Wix","['server: Pepyaka', 'Via: 1.1 google', 'Meta generator: Wix.com Website Builder']"
+hoffmaninstitute.co.uk,https://hoffmaninstitute.co.uk,Succes,16,"MySQL, WooCommerce, WordPress, jQuery, PHP, Yoast SEO, Font Awesome, YouTube, jQuery Migrate, Moment.js, Cloudflare, Hammer.js, Underscore.js, Bootstrap, Cart Functionality, Google Maps","['server: cloudflare', 'Meta generator: WordPress 6.9.4']"
+xn--jobvrkstedet-9cb.nu,https://xn--jobvrkstedet-9cb.nu,Succes,10,"MySQL, W3 Total Cache, WordPress, jQuery, PHP, Font Awesome, jQuery Migrate, Google Font API, Apache, Bootstrap","['server: Apache', 'X-Powered-By: W3 Total Cache/0.9.5.1', 'Meta generator: WordPress 4.5.32']"
+cytofastmed.com,https://cytofastmed.com,"Failed: HTTPConnectionPool(host='cytofastmed.com', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(""HTTPConnection(host='cytofastmed.com', port=80): Failed to resolve 'cytofastmed.com' ([Errno -3] Temporary failure in name resolution)""))",0,,
+appelpsychotherapy.com,https://appelpsychotherapy.com,Succes,4,"React, Lodash, Google Cloud, Wix","['server: Pepyaka', 'Via: 1.1 google', 'Meta generator: Wix.com Website Builder']"
+brucebournesold.com,https://brucebournesold.com,Succes,5,"Akamai, jQuery, jsDelivr, Google Font API, Bootstrap",Could find out only using headers
+nicholsonchiro.com,https://nicholsonchiro.com,Succes,12,"Slick, MySQL, OWL Carousel, WordPress, jQuery, PHP, animate.css, reCAPTCHA, Gravity Forms, Google Font API, Apache, Yoast SEO",['server: Apache']
+pcb-cpb.com,https://pcb-cpb.com,Succes,4,"React, Lodash, Google Cloud, Wix","['server: Pepyaka', 'Via: 1.1 google', 'Meta generator: Wix.com Website Builder']"
+11thhourracing.org,https://11thhourracing.org,Succes,10,"MySQL, Kinsta, WordPress, Google Tag Manager, MailChimp, jQuery, PHP, jQuery Migrate, Cloudflare, Google Font API",['server: cloudflare']
+freo.com.au,https://freo.com.au,Succes,2,"LiteSpeed, jQuery",['server: LiteSpeed']
+chiantifiorentino.it,https://chiantifiorentino.it,Succes,15,"Slick, Microsoft ASP.NET, OWL Carousel, jQuery UI, Google Tag Manager, Windows Server, jQuery, SweetAlert2, Font Awesome, IIS, Leaflet, Plesk, Google Font API, FancyBox, Bootstrap","['server: Microsoft-IIS/10.0', 'X-Powered-By: ASP.NET']"
+3-energie-klaas.de,https://3-energie-klaas.de,Succes,1,Cloudflare,['server: cloudflare']
+redpants.jp,https://redpants.jp,Succes,4,"Google Font API, Stimulus, Cart Functionality, Squarespace",['server: Squarespace']
+1ststopsupply.com,https://1ststopsupply.com,Succes,11,"MySQL, Kinsta, WordPress, jQuery, PHP, Font Awesome, jQuery Migrate, Cloudflare, reCAPTCHA, Google Font API, Yoast SEO",['server: cloudflare']
+bata.edu.hu,https://bata.edu.hu,Succes,6,"jQuery Migrate, MySQL, PHP, WordPress, jQuery, Apache","['server: Apache', 'Meta generator: WordPress 6.9.4']"
+labdemo.com,https://labdemo.com,Succes,11,"MySQL, Nginx, WordPress, jQuery, jsDelivr, PHP, Font Awesome, YouTube, jQuery Migrate, Google Font API, Bootstrap",['server: nginx']
+wrinkle-pei.cz,https://wrinkle-pei.cz,Succes,1,Nginx,['server: nginx']
+davidloeppke.com,https://davidloeppke.com,Succes,9,"OpenResty, Nginx, Ruby, jQuery, Stimulus, Varnish, Lua, Ruby on Rails, jQuery-pjax","['server: openresty', 'Via: 1.1 varnish3 (Varnish/7.4)']"
+2agateway.com,https://2agateway.com,Succes,7,"MySQL, Kinsta, WordPress, PHP, Zip, Cloudflare, eWAY Payments","['server: cloudflare', 'Meta generator: WordPress 6.9.4']"
+koniczynka.info.pl,https://koniczynka.info.pl,Succes,12,"MySQL, W3 Total Cache, jQuery Mobile, WooCommerce, WordPress, jQuery, PHP, Font Awesome, jQuery Migrate, Swiper Slider, Apache, Yoast SEO","['server: Apache/2', 'Meta generator: koniczynka v.1.0.0']"
+celiabedilia.com,https://celiabedilia.com,Succes,4,"React, Lodash, Google Cloud, Wix","['server: Pepyaka', 'Via: 1.1 google', 'Meta generator: Wix.com Website Builder']"
+ledestjernenstu.dk,https://ledestjernenstu.dk,Succes,12,"MySQL, prettyPhoto, OWL Carousel, WordPress, Google Tag Manager, jQuery, PHP, Yoast SEO, jQuery Migrate, Google Font API, Apache, Bootstrap","['server: Apache', 'Meta generator: WordPress 6.9.1']"
+fluxar.com.ar,https://fluxar.com.ar,Succes,11,"MySQL, WordPress, PHP, jQuery, Font Awesome, LiteSpeed, jQuery Migrate, Modernizr, reCAPTCHA, Google Font API, TinyMCE","['server: LiteSpeed', 'X-Powered-By: PHP/8.1.33', 'Meta generator: All in One SEO (AIOSEO) 4.9.0']"
+footasylum.com,https://footasylum.com,Succes,11,"Akamai, Google Tag Manager, Windows Server, jQuery, jsDelivr, Font Awesome, IIS, OneTrust, Google Font API, Bootstrap, Cart Functionality",['server: Microsoft-IIS/10.0']
+1stlocksheathscouts.org.uk,https://1stlocksheathscouts.org.uk,Succes,10,"MySQL, WordPress, jQuery, PHP, Font Awesome, jQuery Migrate, Cloudflare, animate.css, Google Font API, Bootstrap","['server: cloudflare', 'Meta generator: WordPress 6.9.4']"
+tamcconstruction.net,https://tamcconstruction.net,Succes,8,"MySQL, Nginx, WordPress, Google Tag Manager, jQuery, PHP, jQuery Migrate, reCAPTCHA",['server: nginx']
+aardvarkelectriccorp.com,https://aardvarkelectriccorp.com,Succes,1,Cloudflare,['server: cloudflare']
+abbikadabbisbakingco.com,https://abbikadabbisbakingco.com,Succes,4,"MySQL, PHP, Weebly, Cloudflare","['server: cloudflare', 'Meta generator: Square Online']"
+100wwcstlw.org,https://100wwcstlw.org,Succes,1,Cloudflare,['server: cloudflare']
+everhartsoutdoor.com,https://everhartsoutdoor.com,"Failed: HTTPSConnectionPool(host='www.everhartsoutdoor.com', port=443): Read timed out. (read timeout=10)",0,,
+herbalwise.ie,https://herbalwise.ie,Succes,8,"Shop Pay, Google Pay, Shopify, American Express, Cloudflare, Visa, Apple Pay, Cart Functionality",['server: cloudflare']
+thomasrosenbaum.com,https://thomasrosenbaum.com,Succes,4,"Google Font API, Stimulus, Cart Functionality, Squarespace",['server: Squarespace']
+joseph-herber.business.site,https://joseph-herber.business.site,Succes,0,,Could find out only using headers
+needaphysio.com,https://needaphysio.com,Succes,4,"React, Lodash, Google Cloud, Wix","['server: Pepyaka', 'Via: 1.1 google', 'Meta generator: Wix.com Website Builder']"
+1stclairavewest.com,https://1stclairavewest.com,Succes,1,Cloudflare,['server: cloudflare']
+miratrade.com.tr,https://miratrade.com.tr,Succes,11,"MySQL, Twitter typeahead.js, ZURB Foundation, WordPress, PHP, jQuery, Handlebars, Litespeed Cache, jQuery Migrate, Cloudflare, Google Font API","['server: cloudflare', 'X-Powered-By: PHP/7.4.33', 'Meta generator: WordPress 5.7.12']"
+shapirolawfirm.com,https://shapirolawfirm.com,Succes,11,"MySQL, OWL Carousel, WordPress, Lightbox, PHP, jQuery, Font Awesome, jQuery Migrate, animate.css, Google Font API, Apache","['server: Apache', 'X-Powered-By: PHP/7.3.33', 'Meta generator: WordPress 6.3.8']"
+deepseass.com,https://deepseass.com,Succes,8,"MySQL, Google AdSense, WordPress, PHP, jQuery, Font Awesome, jQuery Migrate, Yoast SEO","['server: OVHcloud', 'X-Powered-By: PHP/8.2', 'Meta generator: WordPress 6.9.4']"
+5rcircleprocess.weebly.com,https://5rcircleprocess.weebly.com,Succes,6,"MySQL, PHP, Cloudflare, jQuery, Weebly, Google Font API",['server: cloudflare']
+lighthouseprc.org,https://lighthouseprc.org,Succes,7,"MySQL, WordPress, Google Tag Manager, PHP, WP Rocket, Apache, Yoast SEO","['server: Apache', 'Meta generator: WordPress 6.9.4']"
+construccionesyatecnicas.com,https://construccionesyatecnicas.com,Succes,5,"Nginx, jQuery, SWFObject, Google Font API, Plesk","['server: nginx', 'X-Powered-By: PleskLin']"
+arol.cl,https://arol.cl,Succes,3,"Google AdSense, Apache, DoubleClick Ad Exchange (AdX)",['server: Apache']
+bfnelson.it,https://bfnelson.it,Succes,8,"MySQL, WordPress, Lightbox, PHP, LiteSpeed, Swiper Slider, Google Font API, Yoast SEO","['server: LiteSpeed', 'X-Powered-By: PHP/8.2.30', 'Meta generator: WordPress 6.9.4']"
+unitedveterinaryservice.com,https://unitedveterinaryservice.com,Succes,8,"Slick, MySQL, WordPress, PHP, jQuery, LiteSpeed, jQuery Migrate, Google Font API","['server: LiteSpeed', 'X-Powered-By: PHP/8.0.30', 'Meta generator: WordPress 6.9.4']"
+joburgheritage.org.za,https://joburgheritage.org.za,Succes,12,"Slick, MySQL, Nginx, WooCommerce, WordPress, jQuery, PHP, Font Awesome, jQuery Migrate, Underscore.js, Google Font API, Elementor","['server: nginx', 'Meta generator: WordPress 6.9.4']"
+rivithead.com,https://rivithead.com,Succes,2,"Apache, Cart Functionality",['server: Apache']
+startravelcompany.com,https://startravelcompany.com,"Failed: HTTPConnectionPool(host='startravelcompany.com', port=80): Read timed out. (read timeout=10)",0,,
+sindacatobadanti.it,https://sindacatobadanti.it,Succes,5,"jQuery Migrate, MySQL, PHP, WordPress, jQuery",['server: aruba-proxy']
+jackwills.com,https://jackwills.com,"Failed: HTTPConnectionPool(host='jackwills.com', port=80): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPConnection(host='jackwills.com', port=80) at 0x7f5dd5fca0d0>, 'Connection to jackwills.com timed out. (connect timeout=10)'))",0,,
