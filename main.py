@@ -77,7 +77,8 @@ def scan_domain(domain):
                 if technologies:
                     result['technologies_found'] = ", ".join(technologies)
                     result['technology_count'] = len(technologies)
-                    
+                else:
+                    result['technologies_found'] = ""
                 result['proof_extracted'] = extract_proof_from_header(response.headers, response.text)
             except Exception as fallback_e:
                     result['status'] = f"Failed: {str(fallback_e).splitlines()[0]}"
@@ -92,6 +93,7 @@ def main():
     data = pd.read_parquet(INPUT_FILE)
     domain_col = data.columns[0]
     domains_to_scan = data[domain_col].dropna().unique().tolist()
+    total_technologies = 0
     print(f"Found {len(domains_to_scan)} unique domains")
 
     results = []
@@ -104,7 +106,7 @@ def main():
         for i, future in enumerate(concurrent.futures.as_completed(future_to_domain), 1):
             scan_result = future.result()
             results.append(scan_result)
-            
+            total_technologies += scan_result['technology_count']
             # print data to console
             if scan_result['status'] == 'Success':
                 print(f"[{i}/{len(domains_to_scan)}] correct {scan_result['domain']} -> {scan_result['technology_count']} tech found")
@@ -118,6 +120,7 @@ def main():
         writer.writeheader()
         writer.writerows(results)
         print("Successfully wrote to file!")
+        print(f"found {total_technologies} technologies!")
 
 if __name__ == '__main__':
     main()
